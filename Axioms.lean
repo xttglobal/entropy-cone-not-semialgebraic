@@ -1,0 +1,78 @@
+/-
+Copyright (c) 2026 XTT. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+-/
+import DiscreteEntropy
+
+/-! Kernel axioms of the declarations that carry the paper's results.
+Run with `lake env lean Axioms.lean` after `lake build`. -/
+
+#print axioms DiscreteEntropy.almostEntropicCone_not_semialgebraic
+#print axioms DiscreteEntropy.AllOrders.not_semialgebraic
+#print axioms DiscreteEntropy.AllOrders.not_polyhedral
+#print axioms DiscreteEntropy.AllOrders.restriction_image
+#print axioms DiscreteEntropy.AllOrders.bipolar
+#print axioms DiscreteEntropy.AllOrders.dual_not_semialgebraic
+#print axioms DiscreteEntropy.AllOrders.no_semialgebraic_lifts
+#print axioms DiscreteEntropy.AllOrders.no_finite_LMI_representation
+#print axioms DiscreteEntropy.GMMCone.local_not_semialgebraic
+#print axioms DiscreteEntropy.LocalExamples.independent_local
+#print axioms DiscreteEntropy.LocalExamples.common_local
+#print axioms DiscreteEntropy.Growth.cone_defines_exponential_growth
+#print axioms DiscreteEntropy.Growth.all_orders_not_definable
+#print axioms DiscreteEntropy.Growth.dual_not_definable
+#print axioms DiscreteEntropy.Growth.no_definable_lifts
+#print axioms DiscreteEntropy.Growth.local_not_definable
+#print axioms DiscreteEntropy.Growth.local_no_definable_lifts
+#print axioms DiscreteEntropy.RSPaperStatements.manuscript_main_pos
+#print axioms DiscreteEntropy.RSPaperStatements.manuscript_main
+#print axioms DiscreteEntropy.RSUniversalStabilityLower.universal_lower
+#print axioms DiscreteEntropy.RSUniversalStabilityLower.exists_finite_witness
+#print axioms DiscreteEntropy.GMMCone.logarithmic_upper
+#print axioms DiscreteEntropy.GMMCone.deficit_nonpos_of_error_zero
+#print axioms DiscreteEntropy.Stability.modulus
+#print axioms DiscreteEntropy.Stability.modulus_thin_shell_bracket
+#print axioms DiscreteEntropy.Stability.modulus_logarithmic_upper
+#print axioms DiscreteEntropy.Stability.uniform_error_logarithmic_upper
+#print axioms DiscreteEntropy.ThinShell.modulus_lower_thin_shell
+#print axioms DiscreteEntropy.ThinShell.thin_shell_supplier
+#print axioms DiscreteEntropy.ThinShell.modulus_ge_of_witness
+#print axioms DiscreteEntropy.LocalizedSphere.modulus_lower
+#print axioms DiscreteEntropy.LocalizedSphere.every_small_error_lower
+#print axioms DiscreteEntropy.LocalizedSphere.exists_resources
+#print axioms DiscreteEntropy.LocalizedSphere.exists_total_resources
+#print axioms DiscreteEntropy.Stability.exists_principal_adjustment
+#print axioms DiscreteEntropy.Stability.sharedPadding_scores
+#print axioms DiscreteEntropy.RSPalette.profile_eq_expected
+#print axioms DiscreteEntropy.InducedMatching.scores
+#print axioms DiscreteEntropy.InducedMatching.witness_law
+#print axioms DiscreteEntropy.InducedMatching.modulus_lower_of_supplier
+#print axioms DiscreteEntropy.InducedMatching.sharp_bracket_of_supplier
+#print axioms DiscreteEntropy.InducedMatching.no_supplier_of_sublinear
+#print axioms DiscreteEntropy.Approximation.localized_atom_format_entropy_gap
+#print axioms DiscreteEntropy.Approximation.FactorialRate.double_exponential_floor
+#print axioms DiscreteEntropy.Approximation.localized_double_exponential_entropy_gap
+#print axioms DiscreteEntropy.Approximation.localized_complexity_lower
+#print axioms DiscreteEntropy.Approximation.localized_full_atom_format_entropy_gap
+#print axioms DiscreteEntropy.Approximation.localized_full_double_exponential_entropy_gap
+#print axioms DiscreteEntropy.Approximation.localized_full_complexity_lower
+#print axioms DiscreteEntropy.Template.Localized.quantified_template_gap
+#print axioms DiscreteEntropy.Template.Localized.quantified_template_complexity
+#print axioms DiscreteEntropy.Template.Localized.full_base_template_gap
+#print axioms DiscreteEntropy.Template.Localized.full_base_template_complexity
+#print axioms DiscreteEntropy.Template.Localized.plane_explicit_lifted_gap
+#print axioms DiscreteEntropy.Template.Localized.plane_explicit_lifted_complexity
+#print axioms DiscreteEntropy.Template.Localized.base_explicit_lifted_gap
+#print axioms DiscreteEntropy.Template.Localized.base_explicit_lifted_complexity
+#print axioms DiscreteEntropy.Approximation.Localized.full_base_direct_explicit_gap
+#print axioms DiscreteEntropy.Approximation.Localized.full_base_direct_complexity
+#print axioms DiscreteEntropy.Approximation.linear_polygon_entropy_upper
+#print axioms DiscreteEntropy.Approximation.FullBase.full_base_single_polynomial_upper
+#print axioms DiscreteEntropy.Approximation.Chebyshev.full_single_polynomial_entropy_upper
+#print axioms DiscreteEntropy.Approximation.Chebyshev.single_polynomial_entropy_upper
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_outer_gap
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_outer_exponential_gap
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_outer_complexity
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_convex_gap
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_convex_exponential_gap
+#print axioms DiscreteEntropy.Approximation.Corner.SignGrid.full_base_one_polynomial_convex_complexity

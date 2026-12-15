@@ -1,0 +1,23 @@
+name = "DiscreteEntropy"
+version = "0.1.0"
+defaultTargets = ["DiscreteEntropy"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.32.0"
+
+[[lean_lib]]
+name = "DiscreteEntropy"
+
+[[lean_lib]]
+name = "Entropy"
+globs = ["Entropy.+"]
+
+[[lean_lib]]
+name = "SPLP"
+globs = ["SPLP.+"]
+
+[[lean_lib]]
+name = "Foundations"
+globs = ["Foundations.+"]

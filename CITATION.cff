@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite the paper and this repository."
+title: "The almost-entropic cone of four random variables is not semialgebraic: Lean formalisation"
+authors:
+  - given-names: Julius
+    family-names: Chandler
+    affiliation: XTT
+    orcid: "https://orcid.org/0009-0002-4023-0380"
+repository-code: "https://github.com/xttglobal/entropy-cone-not-semialgebraic"
+license: Apache-2.0
+version: "1.0.0"
+date-released: 2026-12-14
+keywords:
+  - "entropy region"
+  - "almost-entropic cone"
+  - "Ingleton inequality"
+  - "semialgebraic sets"
+  - "information inequalities"
+  - "induced matchings"
