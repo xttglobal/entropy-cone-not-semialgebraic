@@ -1,6 +1,6 @@
 # The almost-entropic cone of four random variables is not semialgebraic
 
-Paper: *The almost-entropic cone of four random variables is not semialgebraic* (link to be added).
+Paper: *The almost-entropic cone of four random variables is not semialgebraic* ([doi:10.5281/zenodo.25218744](https://doi.org/10.5281/zenodo.25218744)).
 
 Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper and in this repository were produced by AI systems in research directed by the author at XTT.
 

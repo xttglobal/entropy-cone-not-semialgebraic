@@ -17,3 +17,14 @@ keywords:
   - "semialgebraic sets"
   - "information inequalities"
   - "induced matchings"
+preferred-citation:
+  type: unpublished
+  title: "The almost-entropic cone of four random variables is not semialgebraic"
+  authors:
+    - given-names: Julius
+      family-names: Chandler
+      affiliation: XTT
+      orcid: "https://orcid.org/0009-0002-4023-0380"
+  doi: "10.5281/zenodo.25218744"
+  url: "https://doi.org/10.5281/zenodo.25218744"
+  year: 2026
