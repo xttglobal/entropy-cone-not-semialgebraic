@@ -6,6 +6,8 @@ Julius Chandler, XTT. The results, proofs and Lean formalisation in the paper an
 
 Lean 4 proofs of the main results of the paper. The closure of the set of entropy profiles of four finite random variables admits no finite description by polynomial sign conditions with real coefficients. The same holds for every n ≥ 4 and for the dual cone; neither cone is a linear image of a semialgebraic set or of a spectrahedron; and for four variables the same holds in every neighbourhood of a point of the cone with zero error and zero Ingleton deficit. All of this remains true with definability in any polynomially bounded expansion of the real field in place of semialgebraicity. There is no linear stability bound for the Ingleton inequality: the stability modulus lies between a thin-shell lower bound of order ε log(1/ε)/log log(1/ε) and the upper bound (2/log 2) ε log(1/ε) + ε + 2ε². Approximations of the normalized cone and of its two-dimensional projections by sets of bounded description size have explicit double-exponential error floors, against polynomial-size upper constructions.
 
+**Note added 15 December 2026.** After posting the paper we learned that Yohsuke Takahashi published a Lean proof on 28 November 2026 that the four-variable almost-entropic cone is not semialgebraic, including the failure of linear stability for Ingleton's inequality: [lefttosolve2/open-math-agents#34235](https://github.com/lefttosolve2/open-math-agents/pull/34235). Our proof was obtained independently and was completed and checked in Lean in early November 2026. The quantitative stability bounds and the approximation results here are not part of that proof.
+
 ## Build
 
 ```sh
